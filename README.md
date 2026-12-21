@@ -1,15 +1,16 @@
 🌟 About Me:
 
-Web Developer educated at **TUC Yrkeshögskola**, where I completed the **Web Development programme** with a Higher Vocational Education Diploma in 2026. My work focuses on practical, accessible, and user-centered web development, with strong attention to structure, maintainability, visual coherence, and long-term usability.
+Fullstack Developer educated at **TUC Yrkeshögskola**, where I completed the **Web Development programme** with a Higher Vocational Education Diploma in May 2026. I am currently studying **System Development .NET** at Medieinstitutet, with a growing focus on backend engineering and software quality. My work focuses on practical, accessible, and user-centered web development, with strong attention to structure, maintainability, visual coherence, and long-term usability.
 
-I work with **HTML, CSS, JavaScript, C#, and SQL**, and have experience with technologies such as **ASP.NET Core, Web API, Entity Framework Core, Razor Pages, MVC, Blazor, WordPress, WooCommerce, and Umbraco**. I also have a strong interest in **UX, accessibility, semantic structure, multilingual content, CMS workflows, and quality-focused development**.
+I work with **C#, SQL, JavaScript, TypeScript, HTML, and CSS**, and have experience with technologies such as **.NET, ASP.NET Core, Web API, Entity Framework Core, Razor Pages, MVC, Blazor, React, React Native, Next.js, PostgreSQL, Supabase, WordPress, WooCommerce, and Umbraco**. I also have a strong interest in **UX, accessibility, semantic structure, multilingual content, CMS workflows, and quality-focused development**.
 
-I am currently continuing my technical development through additional studies in Test Automation with Python, Cloud Development, and an upcoming System Development .NET programme starting in August 2026. Together, these studies strengthen my profile across software development, testing, automation, cloud technologies, backend architecture, DevOps, and production-oriented engineering.
-During the programme, I completed the majority of my courses with **Väl godkänd** _(Passed with distinction)_, including **Design och UX, JavaScript 2, LIA 1, LIA 2, Publiceringsverktyg, and my final degree project**.
+I have also undertaken further studies in **Test Automation with Python** and **Cloud Development** at NBI/Handelsakademin, with the respective certificates pending. Together with my current .NET studies, these strengthen my profile across software development, testing, automation, cloud technologies, backend architecture, DevOps, and production-oriented engineering.
+
+During the Web Development programme, I completed the majority of my courses with **Väl godkänd** _(Passed with distinction)_, including **Design och UX, JavaScript 2, LIA 1, LIA 2, Publiceringsverktyg, and my final degree project**.
 
 💼 **Workplace-Based Learning (LIA)**
 
-During my Web Development programme, I completed two workplace-based learning periods where I worked with real client needs, CMS limitations, content structure, accessibility, SEO, multilingual workflows, and production-oriented web improvements.
+During my Web Development programme, I completed two fully remote workplace-based learning periods, both graded **Väl godkänd** (Passed with distinction), where I worked with real client needs, CMS limitations, content structure, accessibility, SEO, multilingual workflows, and production-oriented web improvements.
 
 **LIA 1 – Dala Hud och Skönhet**  
 _E-commerce migration, product structure, metadata, and content quality_
@@ -98,13 +99,19 @@ A fuller project write-up, including the extended feedback, is available in the 
 
 📘 **Further Studies**
 
-After completing my Web Development diploma, I continued strengthening my technical profile through additional studies in:
+Alongside my Web Development diploma, I have continued strengthening my technical profile through additional studies in:
 
-- **Test Automation with Python** at NBI/Handelsakademin, focused on test methodology, Python programming, test automation, and quality assurance.
+- **Test Automation with Python** at NBI/Handelsakademin (60 YH credits), focused on test methodology, Python programming, test automation, and quality assurance.
 - **Cloud Development** at NBI/Handelsakademin, focused on cloud architecture, deployment workflows, containers, IAM, migration strategies, and secure system design.
-- **System Development .NET** at Medieinstitutet, focused on software development with C#, .NET, API development, databases, Entity Framework, DevOps, AI-assisted development, and modern backend architecture.
+- **[System Development .NET](https://medieinstitutet.se/utbildningar/systemutvecklare-net/)** at Medieinstitutet (400 YH credits, 2026–2028, ongoing), focused on software development with C#, .NET, object-oriented programming, API development, SQL and NoSQL databases, Entity Framework Core, testing, DevOps, AI-assisted development, and modern backend architecture.
 
 These studies build naturally on my web development background by adding stronger foundations in testing, automation, cloud technologies, backend engineering, software architecture, and production-aware development workflows.
+
+### 🌙 **Current Product Project: Her Atlas**
+
+I am the founder and developer of **Her Atlas**, a women's health mobile application in development. I work across requirements, information architecture, privacy, localization, local-first architecture, and incremental delivery, from domain analysis to functionality tested on iPhone.
+
+The mobile application uses **React Native, Expo Router, and TypeScript**, with **Supabase/PostgreSQL** as its cloud foundation. The accompanying website uses **Next.js, React, and TypeScript**. This project gives me an opportunity to combine independent product ownership with practical software architecture, implementation, and testing.
 
 💻 Some of My Past Projects:
 
@@ -158,9 +165,19 @@ As part of the *Fördjupad Programmering* course, I participated in the collabor
 
 ✨ Looking to Collaborate On:
 
+- Junior remote opportunities in .NET, C#, backend and fullstack development, cloud technologies, and test automation
 - Frontend and web design projects  
 - Opportunities involving agile workflows, structured collaboration, and maintainable development  
 - Practical, thoughtful web solutions where structure, usability, and visual coherence matter
+
+I am based in Sweden and particularly interested in international remote teams, with the possibility of long-term remote employment. Spanish is my native language; I work professionally in Swedish and English and have foundational knowledge of German and Slovenian.
+
+I am also seeking predominantly remote, supervised **.NET software development LIA placements** for the following periods:
+
+- **LIA 1:** 27 September to 3 December 2027 (50 YH credits)
+- **LIA 2:** 17 January to 21 April 2028 (70 YH credits)
+
+Occasional pre-agreed visits may be possible. Paid placements and opportunities to continue with the same team after graduation are especially welcome.
 
 📫 How to Reach Me:
 
