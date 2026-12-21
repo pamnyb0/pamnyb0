@@ -170,7 +170,7 @@ As part of the *Fördjupad Programmering* course, I participated in the collabor
 - Opportunities involving agile workflows, structured collaboration, and maintainable development  
 - Practical, thoughtful web solutions where structure, usability, and visual coherence matter
 
-I am based in Sweden and particularly interested in international remote teams, with the possibility of long-term remote employment. Spanish is my native language; I work professionally in Swedish and English and have foundational knowledge of German and Slovenian.
+I am based in Sweden and particularly interested in international remote teams, with the possibility of long-term remote employment. My repositories include projects and documentation in both English and Swedish.
 
 I am also seeking predominantly remote, supervised **.NET software development LIA placements** for the following periods:
 
