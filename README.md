@@ -163,21 +163,61 @@ As part of the *Fördjupad Programmering* course, I participated in the collabor
 
 > 📌 _"This project gave me hands-on experience in handling architectural complexity, integrating REST-style Web API endpoints, and coordinating with a team under realistic development pressure. It also sharpened my practical skills in session handling, user roles, and MVC-based design."_
 
-✨ Looking to Collaborate On:
+## 🌟 Featured Independent Projects
 
-- Junior remote opportunities in .NET, C#, backend and fullstack development, cloud technologies, and test automation
-- Frontend and web design projects  
-- Opportunities involving agile workflows, structured collaboration, and maintainable development  
-- Practical, thoughtful web solutions where structure, usability, and visual coherence matter
+### 🎬 Films & Films Companion
 
-I am based in Sweden and particularly interested in international remote teams, with the possibility of long-term remote employment. My repositories include projects and documentation in both English and Swedish.
+Driven by my longstanding appreciation for classical, international, and independent cinema, I developed **Films**, a privately hosted streaming catalogue integrated into my personal web environment.
 
-I am also seeking predominantly remote, supervised **.NET software development LIA placements** for the following periods:
+Built upon **Jellyfin**, the project combines remotely hosted infrastructure, server administration, a customised cinematic interface, multilingual content, and personalised viewing experiences.
 
-- **LIA 1:** 27 September to 3 December 2027 (50 YH credits)
-- **LIA 2:** 17 January to 21 April 2028 (70 YH credits)
+As the catalogue evolved, I identified functionality that I wanted to introduce myself. This led to the development of **Films Companion**, an open-source Jellyfin plugin built with **C# and .NET 10**.
 
-Occasional pre-agreed visits may be possible. Paid placements and opportunities to continue with the same team after graduation are especially welcome.
+[![Films – My customised streaming catalogue](https://raw.githubusercontent.com/pamnyb0/Films-Companion/main/docs/images/library.jpg)](https://github.com/pamnyb0/Films-Companion)
+
+**Key features and technical implementation:**
+
+- Private, account-specific film recommendations and personal messages
+- Independent multilingual metadata preferences
+- Authenticated REST API endpoints and profile-based access controls
+- Dedicated SQLite database and background metadata processing
+- Custom JavaScript and CSS integration with the Jellyfin web interface
+- Multilingual interface supporting English, Swedish, Spanish, and German
+- Automated smoke tests covering account isolation, data integrity, and localisation
+
+**Technology:** `C#` · `.NET 10` · `ASP.NET Core` · `REST API` · `SQLite` · `JavaScript` · `CSS` · `Linux` · `Jellyfin`
+
+**Development status:** The initial version compiled with zero errors and warnings and passed all 14 automated smoke tests. Authenticated frontend integration and broader compatibility testing remain ongoing.
+
+The project brings together my interests in cinema, backend engineering, software architecture, digital infrastructure, and interface design.
+
+🔗 [Films Companion – GitHub Repository](https://github.com/pamnyb0/Films-Companion)
+
+![Version](https://img.shields.io/badge/version-0.1.0-6f42c1?style=flat-square)
+![License](https://img.shields.io/github/license/pamnyb0/Films-Companion?style=flat-square)
+![Tests](https://img.shields.io/badge/smoke_tests-14%2F14-success?style=flat-square)
+
+---
+
+### 🕷️ Yochlol – Handmaiden of Lolth | Custom Codex Pet
+
+An independent creative and technical project combining my interest in classic **Forgotten Realms** lore, digital character design, animation, and developer-tool customisation.
+
+The creature's visual appearance is inspired by a **Roper**, a form associated with the shapeshifting Yochlol, the Handmaidens of Lolth. Its artistic direction draws upon classic Dungeons & Dragons source material, particularly *Menzoberranzan* (1994).
+
+Created as a custom animated companion for **OpenAI Codex**, the project explores how personal artistic expression, fantasy worldbuilding, and software customisation can coexist within a developer's working environment.
+
+**Focus areas:**
+
+- Lore-informed character design
+- Digital animation and visual assets
+- Developer-environment customisation
+- Creative experimentation with AI-assisted development
+- Character identity and visual consistency
+
+🔗 [Yochlol – Custom Codex Pet – GitHub Repository](https://github.com/pamnyb0/yochlol-handmaiden-of-lolth-codex-pet)
+
+---
 
 📫 How to Reach Me:
 
@@ -186,11 +226,6 @@ Connect with me on [LinkedIn](http://www.linkedin.com/in/pamelanyberg-wd/)!
 Or visit **[www.pamelanyberg.com](https://www.pamelanyberg.com)** to explore my portfolio directly.
 
 Whether it is a collaboration, a creative dev partnership, or a professional opportunity, I would be glad to connect.
-
-🎉 **Fun Fact:**  
-
-I designed a personal logo that has been featured in several of my school projects. I spent quite a bit of time fine-tuning transparency, sharpness, and image quality to get it just right.  
-*Thank you, decades-old Photoshop skills, still holding up strong.*
 
 Feel free to connect if you enjoy web development, exchanging feedback, or building thoughtful digital work. 👩‍💻
 
