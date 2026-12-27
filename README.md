@@ -163,7 +163,15 @@ As part of the *Fördjupad Programmering* course, I participated in the collabor
 
 > 📌 _"This project gave me hands-on experience in handling architectural complexity, integrating REST-style Web API endpoints, and coordinating with a team under realistic development pressure. It also sharpened my practical skills in session handling, user roles, and MVC-based design."_
 
+<br>
+
+---
+
+<br>
+
 ## 🌟 Featured Independent Projects
+
+<br>
 
 ### 🎬 Films & Films Companion
 
@@ -194,10 +202,13 @@ The project brings together my interests in cinema, backend engineering, softwar
 🔗 [Films Companion – GitHub Repository](https://github.com/pamnyb0/Films-Companion)
 
 ![Version](https://img.shields.io/badge/version-0.1.0-6f42c1?style=flat-square)
-![License](https://img.shields.io/github/license/pamnyb0/Films-Companion?style=flat-square)
-![Tests](https://img.shields.io/badge/smoke_tests-14%2F14-success?style=flat-square)
+**Smoke tests:** 14/14 passed · [Licence](https://github.com/pamnyb0/Films-Companion/blob/main/LICENSE)
+
+<br>
 
 ---
+
+<br>
 
 ### 🕷️ Yochlol – Handmaiden of Lolth | Custom Codex Pet
 
